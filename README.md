@@ -18,7 +18,7 @@
 
 ---
 
-## 2. Setup & Launch Instructions (For TA Grading)
+## 2. Setup & Launch Instructions 
 
 Run the following commands from the extracted project root folder:
 
