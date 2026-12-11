@@ -1,0 +1,26 @@
+{
+  "retrievedAt": "2026-12-06T16:30:42.331Z",
+  "attribution": "Data provided by the Leisure and Cultural Services Department (LCSD) and Common Spatial Data Infrastructure (CSDI) Portal via DATA.GOV.HK (The Government of the Hong Kong Special Administrative Region).",
+  "sources": {
+    "activities": {
+      "datasetPage": "https://data.gov.hk/en-data/dataset/hk-lcsd-prog-smartplay-prog",
+      "requestedUrl": "https://data.smartplay.lcsd.gov.hk/rest/cms/api/v1/publ/contents/open-data/activity-prog/file",
+      "resolvedUrl": "https://data.smartplay.lcsd.gov.hk/rest/cms/api/v1/publ/contents/open-data/activity-prog/file",
+      "httpStatus": 200,
+      "recordCount": 6069,
+      "bytes": 10954080,
+      "savedFile": "data/raw/smartplay-activities.json"
+    },
+    "sportsCentres": {
+      "datasetPage": "https://data.gov.hk/en-data/dataset/hk-lcsd-csdi-sports-centres",
+      "csdiGeoportal": "https://portal.csdi.gov.hk/geoportal/?datasetId=lcsd_rcd_1629267205215_31341",
+      "requestedUrl": "https://portal.csdi.gov.hk/server/rest/services/common/lcsd_rcd_1629267205215_31341/FeatureServer/0/query?where=1%3D1&outFields=*&f=geojson&outSR=4326",
+      "resolvedUrl": "https://portal.csdi.gov.hk/server/rest/services/common/lcsd_rcd_1629267205215_31341/FeatureServer/0/query?where=1%3D1&outFields=*&f=geojson&outSR=4326",
+      "httpStatus": 200,
+      "featureCount": 106,
+      "exceededTransferLimit": false,
+      "bytes": 172115,
+      "savedFile": "data/raw/sports-centres.geojson"
+    }
+  }
+}

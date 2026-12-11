@@ -1,0 +1,799 @@
+{
+  "generatedAt": "2026-12-06T16:31:01.546Z",
+  "parameters": {
+    "targetVenueCount": 10,
+    "minActivitiesPerVenue": 3,
+    "defaultPresenter": "Leisure and Cultural Services Department"
+  },
+  "totals": {
+    "rawActivities": 6069,
+    "rawSportsCentres": 106,
+    "validSportsCentres": 106,
+    "matchedActivitiesTotal": 3509,
+    "exactMatchedActivities": 3509,
+    "normalizedMatchedActivities": 0,
+    "exactMatchedUniqueVenues": 94,
+    "normalizedMatchedUniqueMappings": 0,
+    "unmatchedActivityUniqueVenues": 461,
+    "unmatchedSportsCentres": 12,
+    "duplicateActivities": 0,
+    "duplicateSportsCentres": 0,
+    "discardedActivities": 2560,
+    "discardedSportsCentres": 0,
+    "eligibleVenuesMeetingMinimum": 92,
+    "selectedVenuesCount": 10,
+    "selectedEventsCount": 742,
+    "selectedDistrictCount": 10
+  },
+  "selectedVenues": [
+    {
+      "name": "Ap Lei Chau Sports Centre",
+      "district": "Southern",
+      "latitude": 22.244481,
+      "longitude": 114.155416,
+      "activityCount": 78,
+      "matchBreakdown": {
+        "exact": 78,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Chuk Yuen Sports Centre",
+      "district": "Wong Tai Sin",
+      "latitude": 22.345525,
+      "longitude": 114.193513,
+      "activityCount": 64,
+      "matchBreakdown": {
+        "exact": 64,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Fat Kwong Street Sports Centre",
+      "district": "Kowloon City",
+      "latitude": 22.314831,
+      "longitude": 114.181106,
+      "activityCount": 71,
+      "matchBreakdown": {
+        "exact": 71,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Kwun Chung Sports Centre",
+      "district": "Yau Tsim Mong",
+      "latitude": 22.304436,
+      "longitude": 114.168256,
+      "activityCount": 99,
+      "matchBreakdown": {
+        "exact": 99,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Lockhart Road Sports Centre",
+      "district": "Wan Chai",
+      "latitude": 22.278076,
+      "longitude": 114.175419,
+      "activityCount": 74,
+      "matchBreakdown": {
+        "exact": 74,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Pei Ho Street Sports Centre",
+      "district": "Sham Shui Po",
+      "latitude": 22.329243,
+      "longitude": 114.16113,
+      "activityCount": 68,
+      "matchBreakdown": {
+        "exact": 68,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Quarry Bay Sports Centre",
+      "district": "Eastern",
+      "latitude": 22.283689,
+      "longitude": 114.211788,
+      "activityCount": 70,
+      "matchBreakdown": {
+        "exact": 70,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Sheung Wan Sports Centre",
+      "district": "Central and Western",
+      "latitude": 22.286003,
+      "longitude": 114.149626,
+      "activityCount": 82,
+      "matchBreakdown": {
+        "exact": 82,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Shun Lee Tsuen Sports Centre",
+      "district": "Kwun Tong",
+      "latitude": 22.329688,
+      "longitude": 114.225437,
+      "activityCount": 68,
+      "matchBreakdown": {
+        "exact": 68,
+        "normalized": 0
+      }
+    },
+    {
+      "name": "Wo Hing Sports Centre",
+      "district": "North",
+      "latitude": 22.484754,
+      "longitude": 114.143135,
+      "activityCount": 68,
+      "matchBreakdown": {
+        "exact": 68,
+        "normalized": 0
+      }
+    }
+  ],
+  "exactMatches": [
+    {
+      "venue": "Kwun Chung Sports Centre",
+      "activityCount": 99
+    },
+    {
+      "venue": "Fa Yuen Street Sports Centre",
+      "activityCount": 95
+    },
+    {
+      "venue": "Sheung Wan Sports Centre",
+      "activityCount": 82
+    },
+    {
+      "venue": "Ap Lei Chau Sports Centre",
+      "activityCount": 78
+    },
+    {
+      "venue": "Lockhart Road Sports Centre",
+      "activityCount": 74
+    },
+    {
+      "venue": "Fat Kwong Street Sports Centre",
+      "activityCount": 71
+    },
+    {
+      "venue": "Quarry Bay Sports Centre",
+      "activityCount": 70
+    },
+    {
+      "venue": "Pei Ho Street Sports Centre",
+      "activityCount": 68
+    },
+    {
+      "venue": "Shun Lee Tsuen Sports Centre",
+      "activityCount": 68
+    },
+    {
+      "venue": "Wo Hing Sports Centre",
+      "activityCount": 68
+    },
+    {
+      "venue": "Aberdeen Sports Centre",
+      "activityCount": 67
+    },
+    {
+      "venue": "Chuk Yuen Sports Centre",
+      "activityCount": 64
+    },
+    {
+      "venue": "Smithfield Sports Centre",
+      "activityCount": 63
+    },
+    {
+      "venue": "Luen Wo Hui Sports Centre",
+      "activityCount": 62
+    },
+    {
+      "venue": "Po On Road Sports Centre",
+      "activityCount": 61
+    },
+    {
+      "venue": "Tung Chung Man Tung Road Sports Centre",
+      "activityCount": 61
+    },
+    {
+      "venue": "Java Road Sports Centre",
+      "activityCount": 58
+    },
+    {
+      "venue": "Harbour Road Sports Centre",
+      "activityCount": 57
+    },
+    {
+      "venue": "Siu Lun Sports Centre",
+      "activityCount": 57
+    },
+    {
+      "venue": "Tin Shui Wai Sports Centre",
+      "activityCount": 57
+    },
+    {
+      "venue": "Yau Oi Sports Centre",
+      "activityCount": 56
+    },
+    {
+      "venue": "To Kwa Wan Sports Centre",
+      "activityCount": 55
+    },
+    {
+      "venue": "Long Ping Sports Centre",
+      "activityCount": 54
+    },
+    {
+      "venue": "Lung Sum Avenue Sports Centre",
+      "activityCount": 54
+    },
+    {
+      "venue": "Shek Tong Tsui Sports Centre",
+      "activityCount": 54
+    },
+    {
+      "venue": "Yeung Uk Road Sports Centre",
+      "activityCount": 49
+    },
+    {
+      "venue": "Po Kong Village Road Sports Centre",
+      "activityCount": 48
+    },
+    {
+      "venue": "Tai Wo Hau Sports Centre",
+      "activityCount": 46
+    },
+    {
+      "venue": "Hong Kong Velodrome",
+      "activityCount": 45
+    },
+    {
+      "venue": "Wai Tsuen Sports Centre",
+      "activityCount": 45
+    },
+    {
+      "venue": "Lai King Sports Centre",
+      "activityCount": 44
+    },
+    {
+      "venue": "Po Wing Road Sports Centre",
+      "activityCount": 41
+    },
+    {
+      "venue": "Island East Sports Centre",
+      "activityCount": 40
+    },
+    {
+      "venue": "Ma On Shan Sports Centre",
+      "activityCount": 40
+    },
+    {
+      "venue": "Tsing Yi Sports Centre",
+      "activityCount": 40
+    },
+    {
+      "venue": "Hung Hom Municipal Services Building Sports Centre",
+      "activityCount": 39
+    },
+    {
+      "venue": "Tai Po Hui Sports Centre",
+      "activityCount": 39
+    },
+    {
+      "venue": "Tin Fai Road Sports Centre",
+      "activityCount": 39
+    },
+    {
+      "venue": "Osman Ramju Sadick Memorial Sports Centre",
+      "activityCount": 38
+    },
+    {
+      "venue": "Tai Hing Sports Centre",
+      "activityCount": 38
+    },
+    {
+      "venue": "Wong Nai Chung Sports Centre",
+      "activityCount": 38
+    },
+    {
+      "venue": "Sham Shui Po Sports Centre",
+      "activityCount": 37
+    },
+    {
+      "venue": "Shui Wo Street Sports Centre",
+      "activityCount": 37
+    },
+    {
+      "venue": "Yuen Long Sports Centre",
+      "activityCount": 37
+    },
+    {
+      "venue": "Cheung Fat Sports Centre",
+      "activityCount": 36
+    },
+    {
+      "venue": "Hang Hau Sports Centre",
+      "activityCount": 36
+    },
+    {
+      "venue": "Sun Yat Sen Memorial Park Sports Centre",
+      "activityCount": 35
+    },
+    {
+      "venue": "Ngau Tau Kok Road Sports Centre",
+      "activityCount": 34
+    },
+    {
+      "venue": "Tai Po Sports Centre",
+      "activityCount": 34
+    },
+    {
+      "venue": "Chai Wan Sports Centre",
+      "activityCount": 33
+    },
+    {
+      "venue": "Lei Yue Mun Sports Centre",
+      "activityCount": 31
+    },
+    {
+      "venue": "Tsui Lam Sports Centre",
+      "activityCount": 31
+    },
+    {
+      "venue": "Lam Tin South Sports Centre",
+      "activityCount": 30
+    },
+    {
+      "venue": "North Kwai Chung Tang Shiu Kin Sports Centre",
+      "activityCount": 30
+    },
+    {
+      "venue": "Fung Kam Street Sports Centre",
+      "activityCount": 29
+    },
+    {
+      "venue": "Peng Chau Sports Centre",
+      "activityCount": 29
+    },
+    {
+      "venue": "Tin Shui Sports Centre",
+      "activityCount": 29
+    },
+    {
+      "venue": "Tsing Yi Southwest Sports Centre",
+      "activityCount": 29
+    },
+    {
+      "venue": "Leung Tin Sports Centre",
+      "activityCount": 28
+    },
+    {
+      "venue": "Fung Shue Wo Sports Centre",
+      "activityCount": 27
+    },
+    {
+      "venue": "Mei Lam Sports Centre",
+      "activityCount": 27
+    },
+    {
+      "venue": "Stanley Sports Centre",
+      "activityCount": 25
+    },
+    {
+      "venue": "Yuen Wo Road Sports Centre",
+      "activityCount": 25
+    },
+    {
+      "venue": "Tai Kok Tsui Sports Centre",
+      "activityCount": 24
+    },
+    {
+      "venue": "Tseung Kwan O Sports Centre",
+      "activityCount": 24
+    },
+    {
+      "venue": "Choi Hung Road Sports Centre",
+      "activityCount": 23
+    },
+    {
+      "venue": "Tung Cheong Street Sports Centre",
+      "activityCount": 23
+    },
+    {
+      "venue": "Che Kung Temple Sports Centre",
+      "activityCount": 22
+    },
+    {
+      "venue": "Hong Kong Park Sports Centre",
+      "activityCount": 22
+    },
+    {
+      "venue": "Kowloon Park Sports Centre",
+      "activityCount": 22
+    },
+    {
+      "venue": "Yuen Chau Kok Sports Centre",
+      "activityCount": 22
+    },
+    {
+      "venue": "Shek Kip Mei Park Sports Centre",
+      "activityCount": 21
+    },
+    {
+      "venue": "Choi Wing Road Sports Centre",
+      "activityCount": 20
+    },
+    {
+      "venue": "Lai Chi Kok Park Sports Centre",
+      "activityCount": 20
+    },
+    {
+      "venue": "Mui Wo Sports Centre",
+      "activityCount": 20
+    },
+    {
+      "venue": "Ping Shan Tin Shui Wai Sports Centre",
+      "activityCount": 20
+    },
+    {
+      "venue": "Tiu Keng Leng Sports Centre",
+      "activityCount": 19
+    },
+    {
+      "venue": "Fu Heng Sports Centre",
+      "activityCount": 18
+    },
+    {
+      "venue": "Wong Chuk Hang Sports Centre",
+      "activityCount": 18
+    },
+    {
+      "venue": "Ho Man Tin Sports Centre",
+      "activityCount": 17
+    },
+    {
+      "venue": "Hiu Kwong Street Sports Centre",
+      "activityCount": 16
+    },
+    {
+      "venue": "Siu Sai Wan Sports Centre",
+      "activityCount": 15
+    },
+    {
+      "venue": "Tsuen King Circuit Sports Centre",
+      "activityCount": 15
+    },
+    {
+      "venue": "Yue Kwong Road Sports Centre",
+      "activityCount": 14
+    },
+    {
+      "venue": "Kowloon Bay Sports Centre",
+      "activityCount": 12
+    },
+    {
+      "venue": "Morse Park Sports Centre",
+      "activityCount": 12
+    },
+    {
+      "venue": "Kowloon City Sports Centre",
+      "activityCount": 11
+    },
+    {
+      "venue": "Tai Wo Sports Centre",
+      "activityCount": 11
+    },
+    {
+      "venue": "Kai Tak East Sports Centre",
+      "activityCount": 9
+    },
+    {
+      "venue": "Ngau Chi Wan Sports Centre",
+      "activityCount": 9
+    },
+    {
+      "venue": "Sai Wan Ho Sports Centre",
+      "activityCount": 9
+    },
+    {
+      "venue": "Chun Wah Road Sports Centre",
+      "activityCount": 6
+    },
+    {
+      "venue": "Cheung Sha Wan Sports Centre",
+      "activityCount": 2
+    },
+    {
+      "venue": "Ma Chai Hang Sports Centre",
+      "activityCount": 2
+    }
+  ],
+  "normalizedMatches": [],
+  "belowMinimumVenues": [
+    {
+      "nameEN": "Cheung Sha Wan Sports Centre",
+      "district": "Sham Shui Po",
+      "activityCount": 2,
+      "reason": "Fewer than 3 matched activities"
+    },
+    {
+      "nameEN": "Ma Chai Hang Sports Centre",
+      "district": "Wong Tai Sin",
+      "activityCount": 2,
+      "reason": "Fewer than 3 matched activities"
+    }
+  ],
+  "eligibleButNotSelectedCount": 82,
+  "unmatchedSportsCentres": [
+    {
+      "nameEN": "Boundary Street Sports Centre No. 1",
+      "district": "Yau Tsim Mong"
+    },
+    {
+      "nameEN": "Boundary Street Sports Centre No. 2",
+      "district": "Yau Tsim Mong"
+    },
+    {
+      "nameEN": "Cheung Chau Sports Centre",
+      "district": "Islands"
+    },
+    {
+      "nameEN": "Fu Shin Sports Centre",
+      "district": "Tai Po"
+    },
+    {
+      "nameEN": "Heng On Sports Centre",
+      "district": "Sha Tin"
+    },
+    {
+      "nameEN": "Hin Keng Sports Centre",
+      "district": "Sha Tin"
+    },
+    {
+      "nameEN": "Po Lam Sports Centre",
+      "district": "Sai Kung"
+    },
+    {
+      "nameEN": "Praya Street Sports Centre",
+      "district": "Islands"
+    },
+    {
+      "nameEN": "The Jockey Club Tuen Mun Butterfly Beach Sports Centre",
+      "district": "Tuen Mun"
+    },
+    {
+      "nameEN": "Tin Ping Sports Centre",
+      "district": "North"
+    },
+    {
+      "nameEN": "Tsuen Wan Sports Centre",
+      "district": "Tsuen Wan"
+    },
+    {
+      "nameEN": "Tsuen Wan West Sports Centre",
+      "district": "Tsuen Wan"
+    }
+  ],
+  "unmatchedActivityVenuesTop50": [
+    {
+      "venue": "Tai Mei Tuk Water Sports Centre",
+      "activityCount": 130
+    },
+    {
+      "venue": "The Jockey Club Wong Shek Water Sports Centre",
+      "activityCount": 124
+    },
+    {
+      "venue": "Stanley Main Beach Water Sports Centre",
+      "activityCount": 112
+    },
+    {
+      "venue": "Chong Hing Water Sports Centre",
+      "activityCount": 94
+    },
+    {
+      "venue": "Tuen Mun Recreation & Sports Centre",
+      "activityCount": 90
+    },
+    {
+      "venue": "St. Stephen's Beach Water Sports Centre",
+      "activityCount": 82
+    },
+    {
+      "venue": "Kowloon Park Swimming Pool",
+      "activityCount": 66
+    },
+    {
+      "venue": "JC Tuen Mun Butterfly Beach Sports Centre",
+      "activityCount": 53
+    },
+    {
+      "venue": "Aberdeen Tennis & Squash Centre",
+      "activityCount": 51
+    },
+    {
+      "venue": "Po Lam Sports Centre (Non-air-conditioned in Arena)",
+      "activityCount": 39
+    },
+    {
+      "venue": "Heng On Sports Centre (Non-air-conditioned in Arena)",
+      "activityCount": 35
+    },
+    {
+      "venue": "Tsuen Wan Sports Centre (adjacent to Tsuen Wan West Station)",
+      "activityCount": 35
+    },
+    {
+      "venue": "Cheung Chau Sports Centre (Adjacent to St. John Hospital)",
+      "activityCount": 33
+    },
+    {
+      "venue": "Kowloon Park (Green Education and Resource Centre)",
+      "activityCount": 32
+    },
+    {
+      "venue": "Tsuen Wan West Sports Centre (adjacent to Belvedere Garden)",
+      "activityCount": 29
+    },
+    {
+      "venue": "Hin Keng Sports Centre (Non-air-conditioned in Arena)",
+      "activityCount": 27
+    },
+    {
+      "venue": "Siu Lek Yuen Road Playground",
+      "activityCount": 26
+    },
+    {
+      "venue": "Fu Shin Sports Centre (Non-air-conditioned in Arena)",
+      "activityCount": 25
+    },
+    {
+      "venue": "Wu Shan Bowling Green",
+      "activityCount": 25
+    },
+    {
+      "venue": "Sha Tin Jockey Club Public Squash Courts",
+      "activityCount": 23
+    },
+    {
+      "venue": "Sun Yat Sen Memorial Park Swimming Pool",
+      "activityCount": 22
+    },
+    {
+      "venue": "Tin Ping Sports Centre (Non-air-conditioned in Arena)",
+      "activityCount": 21
+    },
+    {
+      "venue": "Tai Po Waterfront Park",
+      "activityCount": 20
+    },
+    {
+      "venue": "Po Tsui Park",
+      "activityCount": 18
+    },
+    {
+      "venue": "Siu Sai Wan Swimming Pool",
+      "activityCount": 18
+    },
+    {
+      "venue": "Tsing Sin Playground",
+      "activityCount": 18
+    },
+    {
+      "venue": "Kennedy Town Swimming Pool",
+      "activityCount": 17
+    },
+    {
+      "venue": "Morrison Hill Swimming Pool",
+      "activityCount": 17
+    },
+    {
+      "venue": "North District Sports Ground",
+      "activityCount": 17
+    },
+    {
+      "venue": "Tung Cheong Street Swimming Pool",
+      "activityCount": 15
+    },
+    {
+      "venue": "Tso Kung Tam Outdoor Recreation Centre",
+      "activityCount": 14
+    },
+    {
+      "venue": "Tung Chung Swimming Pool",
+      "activityCount": 14
+    },
+    {
+      "venue": "Hang Hau Man Kuk Lane Park",
+      "activityCount": 13
+    },
+    {
+      "venue": "Praya Street Sports Centre (In Cheung Chau Municipal Services Building)",
+      "activityCount": 13
+    },
+    {
+      "venue": "Victoria Park Swimming Pool",
+      "activityCount": 13
+    },
+    {
+      "venue": "Boundary Street Sports Centre",
+      "activityCount": 12
+    },
+    {
+      "venue": "Open Area outside Wing On Department Store, Discovery Bay",
+      "activityCount": 12
+    },
+    {
+      "venue": "Sai Kung ORC",
+      "activityCount": 12
+    },
+    {
+      "venue": "Cheung Chau Park (Tennis Court)",
+      "activityCount": 11
+    },
+    {
+      "venue": "Kwun Tong Swimming Pool",
+      "activityCount": 11
+    },
+    {
+      "venue": "Morse Park Swimming Pool",
+      "activityCount": 11
+    },
+    {
+      "venue": "Ngau Chi Wan Park (Archery Range)",
+      "activityCount": 11
+    },
+    {
+      "venue": "Sheung Ning Playground",
+      "activityCount": 11
+    },
+    {
+      "venue": "Siu Sai Wan Sports Ground",
+      "activityCount": 11
+    },
+    {
+      "venue": "Tsing Yi Park",
+      "activityCount": 11
+    },
+    {
+      "venue": "Tung Chau Street Park",
+      "activityCount": 11
+    },
+    {
+      "venue": "Victoria Park",
+      "activityCount": 11
+    },
+    {
+      "venue": "Tung Chung North Park",
+      "activityCount": 10
+    },
+    {
+      "venue": "Hau Tak Estate",
+      "activityCount": 9
+    },
+    {
+      "venue": "Kowloon Park (Sculpture Walk)",
+      "activityCount": 9
+    }
+  ],
+  "duplicates": {
+    "activities": [],
+    "sportsCentres": []
+  },
+  "discardedSummary": {
+    "sportsCentres": [],
+    "activitiesByReason": [
+      {
+        "reason": "Venue not matched to official Sports Centres GeoJSON (NameEN)",
+        "count": 2560
+      }
+    ]
+  }
+}

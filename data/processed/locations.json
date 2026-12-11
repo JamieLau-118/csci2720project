@@ -1,0 +1,298 @@
+[
+  {
+    "sourceObjectId": 54,
+    "name": "Ap Lei Chau Sports Centre",
+    "normalizedName": "ap lei chau sports centre",
+    "district": "Southern",
+    "sourceDistrict": "SOUTHERN",
+    "address": "8 Hung Shing Street, Apleichau",
+    "latitude": 22.244481,
+    "longitude": 114.155416,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "VOLLEYBALL COURTS",
+      "NETBALL COURTS",
+      "BADMINTON COURTS",
+      "BOWLING GREENS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "ACTIVITY ROOMS",
+      "FITNESS ROOMS",
+      "DANCE ROOMS",
+      "CHILDREN'S PLAY ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2010-01-13T10:48:50.000Z",
+    "matchedEventCount": 78,
+    "matchBreakdown": {
+      "exact": 78,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 1,
+    "name": "Chuk Yuen Sports Centre",
+    "normalizedName": "chuk yuen sports centre",
+    "district": "Wong Tai Sin",
+    "sourceDistrict": "WONG TAI SIN",
+    "address": "10 Chuk Yuen Road, Kowloon",
+    "latitude": 22.345525,
+    "longitude": 114.193513,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "VOLLEYBALL COURTS",
+      "BADMINTON COURTS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "ACTIVITY ROOMS",
+      "FITNESS ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2026-10-05T09:27:47.000Z",
+    "matchedEventCount": 64,
+    "matchBreakdown": {
+      "exact": 64,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 85,
+    "name": "Fat Kwong Street Sports Centre",
+    "normalizedName": "fat kwong street sports centre",
+    "district": "Kowloon City",
+    "sourceDistrict": "KOWLOON CITY",
+    "address": "18 Good Shepherd Street, Ho Man Tin",
+    "latitude": 22.314831,
+    "longitude": 114.181106,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "VOLLEYBALL COURTS",
+      "BADMINTON COURTS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "ACTIVITY ROOMS",
+      "FITNESS ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2010-01-13T10:42:52.000Z",
+    "matchedEventCount": 71,
+    "matchBreakdown": {
+      "exact": 71,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 100,
+    "name": "Kwun Chung Sports Centre",
+    "normalizedName": "kwun chung sports centre",
+    "district": "Yau Tsim Mong",
+    "sourceDistrict": "YAU TSIM MONG",
+    "address": "5/F - 7/F, 17 Bowring Street, Jordon",
+    "latitude": 22.304436,
+    "longitude": 114.168256,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "VOLLEYBALL COURTS",
+      "BADMINTON COURTS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "ACTIVITY ROOMS",
+      "FITNESS ROOMS",
+      "DANCE ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2010-01-13T10:39:37.000Z",
+    "matchedEventCount": 99,
+    "matchBreakdown": {
+      "exact": 99,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 75,
+    "name": "Lockhart Road Sports Centre",
+    "normalizedName": "lockhart road sports centre",
+    "district": "Wan Chai",
+    "sourceDistrict": "WAN CHAI",
+    "address": "10/F Lockhart Road Municipal Services Building, 225 Hennessy Road, Wanchai",
+    "latitude": 22.278076,
+    "longitude": 114.175419,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "VOLLEYBALL COURTS",
+      "BADMINTON COURTS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "ACTIVITY ROOMS",
+      "FITNESS ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2010-01-13T10:45:03.000Z",
+    "matchedEventCount": 74,
+    "matchBreakdown": {
+      "exact": 74,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 17,
+    "name": "Pei Ho Street Sports Centre",
+    "normalizedName": "pei ho street sports centre",
+    "district": "Sham Shui Po",
+    "sourceDistrict": "SHAM SHUI PO",
+    "address": "5/F - U6/F, Pei Ho Street Municipal Services Building, 333 Ki Lung Street, Sham Shui Po, Kowloon",
+    "latitude": 22.329243,
+    "longitude": 114.16113,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "VOLLEYBALL COURTS",
+      "BADMINTON COURTS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "ACTIVITY ROOMS",
+      "FITNESS ROOMS",
+      "DANCE ROOMS",
+      "CHILDREN'S PLAY ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2025-03-26T04:00:54.000Z",
+    "matchedEventCount": 68,
+    "matchBreakdown": {
+      "exact": 68,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 11,
+    "name": "Quarry Bay Sports Centre",
+    "normalizedName": "quarry bay sports centre",
+    "district": "Eastern",
+    "sourceDistrict": "EASTERN",
+    "address": "6/F & 7/F, Quarry Bay Municipal Services Building, 38 Quarry Bay Street, Quarry Bay",
+    "latitude": 22.283689,
+    "longitude": 114.211788,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "VOLLEYBALL COURTS",
+      "BADMINTON COURTS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "ACTIVITY ROOMS",
+      "FITNESS ROOMS",
+      "DANCE ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2025-04-28T06:56:27.000Z",
+    "matchedEventCount": 70,
+    "matchBreakdown": {
+      "exact": 70,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 13,
+    "name": "Sheung Wan Sports Centre",
+    "normalizedName": "sheung wan sports centre",
+    "district": "Central and Western",
+    "sourceDistrict": "CENTRAL AND WESTERN",
+    "address": "11/F - 13/F,  Sheung Wan Municipal Services Building, No. 345 Queen's Road Central, Sheung Wan",
+    "latitude": 22.286003,
+    "longitude": 114.149626,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "VOLLEYBALL COURTS",
+      "BADMINTON COURTS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "ACTIVITY ROOMS",
+      "FITNESS ROOMS",
+      "DANCE ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2025-04-28T02:25:18.000Z",
+    "matchedEventCount": 82,
+    "matchBreakdown": {
+      "exact": 82,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 101,
+    "name": "Shun Lee Tsuen Sports Centre",
+    "normalizedName": "shun lee tsuen sports centre",
+    "district": "Kwun Tong",
+    "sourceDistrict": "KWUN TONG",
+    "address": "Shun Lee Tsuen Road, Kwun Tong",
+    "latitude": 22.329688,
+    "longitude": 114.225437,
+    "facilityTypes": [
+      "BASKETBALL COURTS",
+      "NETBALL COURTS",
+      "BADMINTON COURTS",
+      "GYMNASTICS TRAINING HALL",
+      "FITNESS ROOMS",
+      "DANCE ROOMS",
+      "TABLE TENNIS TABLES",
+      "SQUASH COURTS",
+      "ACTIVITY ROOMS",
+      "GOLF FACILITIES",
+      "SPORTS CLIMBING FACILITIES",
+      "CHILDREN'S PLAY ROOMS"
+    ],
+    "openingHours": null,
+    "telephone": null,
+    "website": "http://www.lcsd.gov.hk/en/facilities/facilitieslist/landsports/sportcentre.html",
+    "sourceLastUpdate": "2010-01-13T10:39:29.000Z",
+    "matchedEventCount": 68,
+    "matchBreakdown": {
+      "exact": 68,
+      "normalized": 0
+    }
+  },
+  {
+    "sourceObjectId": 22,
+    "name": "Wo Hing Sports Centre",
+    "normalizedName": "wo hing sports centre",
+    "district": "North",
+    "sourceDistrict": "NORTH",
+    "address": "8 Wo Ming Lane, Fanling",
+    "latitude": 22.484754,
+    "longitude": 114.143135,
+    "facilityTypes": [
+      "ACTIVITY ROOMS",
+      "AMERICAN POOL TABLES",
+      "BADMINTON COURTS",
+      "BASKETBALL COURTS",
+      "FITNESS ROOMS",
+      "SQUASH COURTS",
+      "TABLE TENNIS TABLES",
+      "VOLLEYBALL COURTS",
+      "INDOOR TENNIS COURTS"
+    ],
+    "openingHours": "7am to 11pm daily (except maintenance days)",
+    "telephone": "2669 7057",
+    "website": "https://www.lcsd.gov.hk/clpss/en/webApp/Facility/Details.do?ftid=0&fcid=&did=7",
+    "sourceLastUpdate": "2025-03-17T03:44:16.000Z",
+    "matchedEventCount": 68,
+    "matchBreakdown": {
+      "exact": 68,
+      "normalized": 0
+    }
+  }
+]
