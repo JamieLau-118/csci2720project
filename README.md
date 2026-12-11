@@ -6,12 +6,6 @@
 - 32 RIDWAN Arib (`1155229420`)
 - 32 WICKLINE Gabriel John Niswonger (`1155284084`)
 
----
-
-## Academic Honesty Declaration
-
-> **[ACTION REQUIRED BEFORE SUBMISSION]**  
-> Please confirm that all group members have carefully read the CUHK Policy on Honesty in Academic Work (https://www.cuhk.edu.hk/policy/academichonesty/) and insert the official required CUHK Academic Honesty Declaration here.
 
 ---
 
