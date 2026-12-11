@@ -13,6 +13,13 @@
 
 ---
 
+## Academic Honesty Declaration
+
+
+> all group members have carefully read the CUHK Policy on Honesty in Academic Work (https://www.cuhk.edu.hk/policy/academichonesty/) and insert the official required CUHK Academic Honesty Declaration here.
+
+---
+
 ## 1. System Requirements
 
 - **Node.js:** v18.17.0 (or compatible Node >= 18.17.0)
